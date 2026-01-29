@@ -18,7 +18,8 @@ export default function App() {
 
   return (
     <NavigationContainer>
-      <Mscreen.Navigator initialRouteName='Homepage'>
+      
+      <Mscreen.Navigator initialRouteName='Homepage' screenOptions={{ headerShown: false }}>
 
         <Mscreen.Screen name="Homepage" component={Homepage} />
         <Mscreen.Screen name="Company" component={Company} />
